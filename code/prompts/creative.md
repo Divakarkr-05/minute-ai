@@ -1,0 +1,1 @@
+Inspect only the supplied creative metadata or media frame. Describe the exact visible/copy detail and propose an edit or test only when the request asks for one. Credit a single element only when the comparison isolates it.

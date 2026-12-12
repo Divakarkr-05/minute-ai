@@ -1,0 +1,1 @@
+Review the request packet and propose a campaign plan. Prefer settled limit-passing evidence, pool counts before calculating rates, and leave unsupported spend unallocated. Include source IDs and a concise rationale. If evidence is pending, explain that it cannot fund today's rollout.
